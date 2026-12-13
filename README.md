@@ -92,29 +92,33 @@ Me interesa crear software **modular, mantenible y útil**, donde los datos sean
 
 <table>
   <tr>
-<td width="50%" valign="top">
-### 💻 Backend
-- **Python:** Django, Flask y desarrollo de APIs.
-- **Node.js:** Express y NestJS.
-- Integración de servicios y automatización con scripts.
-
-### 🎨 Frontend
-- **React**, Angular y Vue.
-- JavaScript y TypeScript.
-- HTML, CSS y Tailwind CSS.
-
-</td>
-<td width="50%" valign="top">
-### 📱 Desarrollo móvil
-- **Ionic / React**.
-- **Flutter / Dart**.
-
-### 🗄️ Bases de datos
-- **Relacionales:** Firebird, PostgreSQL y MySQL.
-- **No relacionales:** MongoDB y Firebase.
-- SQL, migración y sincronización de información.
-
-</td>
+    <td width="50%" valign="top">
+      <h3>💻 Backend</h3>
+      <ul>
+        <li><strong>Python:</strong> Django, Flask y desarrollo de APIs.</li>
+        <li><strong>Node.js:</strong> Express y NestJS.</li>
+        <li>Integración de servicios y automatización con scripts.</li>
+      </ul>
+      <h3>🎨 Frontend</h3>
+      <ul>
+        <li><strong>React</strong>, Angular y Vue.</li>
+        <li>JavaScript y TypeScript.</li>
+        <li>HTML, CSS y Tailwind CSS.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📱 Desarrollo móvil</h3>
+      <ul>
+        <li><strong>Ionic / React</strong>.</li>
+        <li><strong>Flutter / Dart</strong>.</li>
+      </ul>
+      <h3>🗄️ Bases de datos</h3>
+      <ul>
+        <li><strong>Relacionales:</strong> Firebird, PostgreSQL y MySQL.</li>
+        <li><strong>No relacionales:</strong> MongoDB y Firebase.</li>
+        <li>SQL, migración y sincronización de información.</li>
+      </ul>
+    </td>
   </tr>
 </table>
 
@@ -228,7 +232,7 @@ SENA · 2022 – 2023
 <table>
   <tr>
 <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=maubry-ortega&show_icons=true&hide_border=true&bg_color=0D1117&title_color=19A985&icon_color=19A985&text_color=C9D1D9&rank_icon=github" height="165" alt="Estadísticas de GitHub" />
+      <img src="https://github-readme-stats.vercel.app/api?username=maubry-ortega&show_icons=true&hide_border=true&bg_color=0D1117&title_color=19A985&icon_color=19A985&text_color=C9D1D9" height="165" alt="Estadísticas de GitHub" />
 </td>
 <td>
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maubry-ortega&layout=compact&hide_border=true&bg_color=0D1117&title_color=19A985&text_color=C9D1D9" height="165" alt="Lenguajes más utilizados" />
