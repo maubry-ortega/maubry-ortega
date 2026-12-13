@@ -6,7 +6,7 @@
 <div align="center">
 
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:101827,55:123C3A,100:19A985&text=Maubry%20Yadid%20Ortega%20S%C3%A1nchez&fontColor=FFFFFF&fontSize=34&fontAlignY=38&desc=Software%20Developer%20%7C%20Data%20Integration%20%26%20Full%20Stack&descAlignY=59&descSize=16"
+    src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:101827,55:123C3A,100:19A985&text=Maubry%20Yadid%20Ortega%20S%C3%A1nchez&fontColor=FFFFFF&fontSize=34&fontAlignY=38&desc=Software%20Developer%20%7C%20Data%20Integration%20y%20Full%20Stack&descAlignY=59&descSize=16"
     width="100%"
     alt="Banner de Maubry Yadid Ortega Sánchez"
   />
