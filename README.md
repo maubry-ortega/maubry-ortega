@@ -34,34 +34,31 @@
 
 <br />
 
-<table>
-  <tr>
-    <td width="62%" valign="middle">
+<div align="center">
 
 ### 👨‍💻 Sobre mí
 
-Soy **Tecnólogo en Análisis y Desarrollo de Software**, enfocado en desarrollo de software, integración de datos y automatización de procesos.
+**Tecnólogo en Análisis y Desarrollo de Software**, enfocado en desarrollo de software, integración de datos y automatización de procesos.
 
 Tengo experiencia construyendo soluciones backend, frontend y móviles, conectando sistemas empresariales y trabajando con bases de datos. He participado en la migración de más de **70.000 registros** desde Firebird hacia un sistema web de cotizaciones, además de automatizar la sincronización de precios y existencias con WooCommerce.
 
 Me interesa crear software **modular, mantenible y útil**, donde los datos sean confiables y los procesos estén bien estructurados.
 
-    </td>
-    <td width="38%" align="center" valign="middle">
+<br />
 
 <img src="https://img.shields.io/badge/70.000%2B-Registros%20integrados-19A985?style=for-the-badge&labelColor=101827" alt="Más de 70.000 registros integrados" />
-<br /><br />
+&nbsp;
 <img src="https://img.shields.io/badge/300%2B-Productos%20sincronizados-0F766E?style=for-the-badge&labelColor=101827" alt="Aproximadamente 300 productos sincronizados" />
-<br /><br />
+&nbsp;
 <img src="https://img.shields.io/badge/3-Sedes%20con%20CLDARP-3880FF?style=for-the-badge&labelColor=101827" alt="CLDARP implementado en tres sedes" />
+
 <br /><br />
+
 <a href="https://maubry-ortega.github.io/Portafolio/">
-  <img src="https://img.shields.io/badge/Ver%20experiencia-y%20proyectos-19A985?style=flat-square&logo=googlechrome&logoColor=white" alt="Ver experiencia y proyectos" />
+  <img src="https://img.shields.io/badge/Ver%20experiencia%20y%20proyectos-19A985?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ver experiencia y proyectos" />
 </a>
 
-    </td>
-  </tr>
-</table>
+</div>
 
 ---
 
@@ -95,8 +92,7 @@ Me interesa crear software **modular, mantenible y útil**, donde los datos sean
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-
+<td width="50%" valign="top">
 ### 💻 Backend
 - **Python:** Django, Flask y desarrollo de APIs.
 - **Node.js:** Express y NestJS.
@@ -107,9 +103,8 @@ Me interesa crear software **modular, mantenible y útil**, donde los datos sean
 - JavaScript y TypeScript.
 - HTML, CSS y Tailwind CSS.
 
-    </td>
-    <td width="50%" valign="top">
-
+</td>
+<td width="50%" valign="top">
 ### 📱 Desarrollo móvil
 - **Ionic / React**.
 - **Flutter / Dart**.
@@ -119,7 +114,7 @@ Me interesa crear software **modular, mantenible y útil**, donde los datos sean
 - **No relacionales:** MongoDB y Firebase.
 - SQL, migración y sincronización de información.
 
-    </td>
+</td>
   </tr>
 </table>
 
@@ -232,12 +227,12 @@ SENA · 2022 – 2023
 
 <table>
   <tr>
-    <td>
+<td>
       <img src="https://github-readme-stats.vercel.app/api?username=maubry-ortega&show_icons=true&hide_border=true&bg_color=0D1117&title_color=19A985&icon_color=19A985&text_color=C9D1D9&rank_icon=github" height="165" alt="Estadísticas de GitHub" />
-    </td>
-    <td>
+</td>
+<td>
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maubry-ortega&layout=compact&hide_border=true&bg_color=0D1117&title_color=19A985&text_color=C9D1D9" height="165" alt="Lenguajes más utilizados" />
-    </td>
+</td>
   </tr>
 </table>
 
